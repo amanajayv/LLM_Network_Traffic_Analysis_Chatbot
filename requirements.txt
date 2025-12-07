@@ -1,0 +1,15 @@
+# Data Processing
+pandas==2.2.0
+numpy==1.26.3
+pyshark==0.6         # The wrapper for Wireshark/TShark to read .pcap files
+
+# AI & Vector Database
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-google-genai==0.0.6  # For Google Gemini
+chromadb==0.4.22     # The Vector Database
+sentence-transformers==2.3.1  # For turning text into embeddings
+
+# Web Interface
+streamlit==1.30.0
+python-dotenv==1.0.1 # To manage your API Keys safely
